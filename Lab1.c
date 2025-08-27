@@ -8,9 +8,9 @@ Code Sources:
 Name: Andrew Howell
 Creation date: 8/27/25
 */
-#include <stdio.h>
+#include <stdio.h> // includes input and output
 
-void main()
+void main() // start point fo program
 {
-    printf("Hello World");
+    printf("bye World"); // prints string
 }
